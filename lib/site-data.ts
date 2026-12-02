@@ -169,8 +169,21 @@ export const creatorTopics = ['Software architecture', 'ML implementations', 'Ba
 
 export const credential = {
   label: 'Guinness World Records',
-  title: 'Verified Record Participant',
+  title: 'World Record Achievement',
+  subtitle: 'Certificate of Participation // Officially Amazing',
   meta: 'Largest picture mosaic formed by people — 4,500 participants, Jeddah, 14 Nov 2017',
+  description:
+    'Recognized by Guinness World Records as part of the 4,500-participant human mosaic organized by Abeer Medical Group in Jeddah, Saudi Arabia on World Diabetes Day (14 November 2017).',
   image: '/images/guinness-certificate.jpg',
-  alt: 'Guinness World Records Certificate of Participation issued to Haadil Hayath Basha for contributing to the record for the largest picture mosaic formed by people',
+  alt: 'Official Guinness World Records Certificate of Participation issued to Haadil Hayath Basha for contributing to the largest picture mosaic formed by people (4,500 participants, Jeddah, 14 November 2017)',
+  eventImage: '/images/world-diabetes-day-2017.jpg',
+  eventAlt:
+    'Aerial view of the World Diabetes Day 2017 Guinness World Records human picture mosaic formed by 4,500 participants in Jeddah, Saudi Arabia',
+  eventCaption: 'World Diabetes Day 2017 // 4,500-Person Human Mosaic',
+  videoUrl: 'https://youtu.be/f_yf76H5wvY?si=Hf29WrZJurY0N3Z-',
+  stats: [
+    { key: 'Participants', value: '4,500' },
+    { key: 'Verified Date', value: '14 Nov 2017' },
+    { key: 'Location', value: 'Jeddah, KSA' },
+  ],
 }

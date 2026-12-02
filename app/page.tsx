@@ -7,6 +7,7 @@ import { HudNav } from '@/components/hud-nav'
 import { Philosophy } from '@/components/philosophy'
 import { StackMatrix } from '@/components/stack-matrix'
 import { Ticker } from '@/components/ticker'
+import { WorldRecordShowcase } from '@/components/world-record-showcase'
 
 export default function Page() {
   return (
@@ -19,6 +20,7 @@ export default function Page() {
         <Hero />
         <Ticker />
         <Philosophy />
+        <WorldRecordShowcase />
         <Deployments />
         <StackMatrix />
         <Community />

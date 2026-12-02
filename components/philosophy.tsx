@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import { ScrambleText } from '@/components/scramble-text'
-import { credential, education, principles } from '@/lib/site-data'
+import { education, principles } from '@/lib/site-data'
 
 export function Philosophy() {
   return (
@@ -60,18 +60,6 @@ export function Philosophy() {
                 <span>Thinking in systems</span>
               </figcaption>
             </figure>
-
-            <div className="record-badge" data-reveal>
-              <div className="record-badge__shine" aria-hidden="true" />
-              <div className="record-badge__photo">
-                <Image src={credential.image} alt={credential.alt} width={220} height={267} />
-              </div>
-              <div className="record-badge__body">
-                <p className="record-badge__label">{credential.label}</p>
-                <p className="record-badge__title">{credential.title}</p>
-                <p className="record-badge__meta">{credential.meta}</p>
-              </div>
-            </div>
 
             <div className="spec-sheet" data-reveal>
               <h3 className="spec-sheet__head">{'Education // Background'}</h3>
