@@ -84,9 +84,9 @@ export function Hero() {
           </h1>
 
           <p className="hero__lede" data-hero-fade>
-            B.Tech CSE at IIIT Sri City. I build AI systems that forecast instead of react — from
-            Gemini-powered candidate evaluation to production-style regression pipelines — and
-            break them down for other developers as @codeh.
+            B.Tech CSE at IIIT Sri City. I build AI &amp; ML systems — from 6-dimensional
+            interview evaluation with Smart Hire AI to house price prediction and Python
+            automation — and break them down for other developers as @codeh.
           </p>
 
           <div className="hero__actions" data-hero-fade>

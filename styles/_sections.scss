@@ -365,6 +365,11 @@
 
   &__photo {
     aspect-ratio: 4 / 5;
+
+    img {
+      object-position: 50% 0%;
+      transform-origin: 50% 35%;
+    }
   }
 
   &__content {
