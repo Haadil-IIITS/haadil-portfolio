@@ -34,10 +34,6 @@ export const callouts = [
 
 export const principles = [
   {
-    title: 'Forecast, don’t react',
-    text: 'DrowsyAhead predicts fatigue before it shows, instead of flagging it after the fact.',
-  },
-  {
     title: 'Pipelines over notebooks',
     text: 'Imputation, transforms and evaluation are built as repeatable stages, not one-off cells.',
   },
@@ -129,9 +125,8 @@ export const stackMatrix = [
     title: 'AI & Inference',
     items: [
       { name: 'Regression & feature pipelines', level: 84 },
-      { name: 'Sequence models (GRU / TCN)', level: 82 },
       { name: 'Gemini API', level: 80 },
-      { name: 'MediaPipe', level: 76 },
+      { name: 'Prompt engineering', level: 78 },
     ],
   },
   {

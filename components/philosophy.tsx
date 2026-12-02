@@ -62,10 +62,11 @@ export function Philosophy() {
             </figure>
 
             <div className="record-badge" data-reveal>
+              <div className="record-badge__shine" aria-hidden="true" />
               <div className="record-badge__photo">
-                <Image src={credential.image} alt={credential.alt} width={96} height={133} />
+                <Image src={credential.image} alt={credential.alt} width={220} height={267} />
               </div>
-              <div>
+              <div className="record-badge__body">
                 <p className="record-badge__label">{credential.label}</p>
                 <p className="record-badge__title">{credential.title}</p>
                 <p className="record-badge__meta">{credential.meta}</p>
